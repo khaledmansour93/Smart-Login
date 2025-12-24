@@ -1,0 +1,96 @@
+:root {
+  --bg-darkblue: #24353f;
+  --cyan: #17a2b8;
+  --white: #fff;
+}
+
+body {
+  font-family: "Titillium Web", sans-serif;
+  height: 75vh;
+}
+
+body,
+.content,
+.navbar {
+  background-color: var(--bg-darkblue);
+}
+
+.content,
+.navbar {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.email,
+.password,
+.name,
+.email:focus,
+.password:focus,
+.name:focus {
+  background-color: transparent;
+}
+
+.email:focus,
+.password:focus,
+.name:focus {
+  box-shadow: none;
+}
+
+.email::placeholder,
+.password::placeholder,
+.name::placeholder {
+  color: #dee2e6;
+}
+
+.email,
+.password,
+.name {
+  caret-color: var(--white);
+}
+
+.title,
+.login-btn,
+.signup-btn,
+.username {
+  color: var(--cyan);
+}
+
+.login-btn,
+.signup-btn,
+.login-btn:hover,
+.signup-btn:hover {
+  border-color: var(--cyan);
+}
+
+.login-btn:hover,
+.signup-btn:hover {
+  background-color: var(--cyan);
+}
+
+.email,
+.password,
+.name,
+.email:focus,
+.password:focus,
+.name:focus,
+.login-btn:hover,
+.signup-btn:hover,
+p,
+a {
+  color: var(--white);
+}
+
+.link:hover {
+  text-decoration: underline !important;
+}
+
+.logout-btn {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.logout-btn:hover {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.navbar-brand:hover {
+  text-decoration: none;
+}
